@@ -41,17 +41,8 @@ public class OptimUnit : MonoBehaviour
         Profiler.EndSample();
         Profiler.BeginSample("Rotating");
 
-        var t = transform;
-
-        if(transform.position.x <= 0)
-            transform.Rotate(currentAngularVelocity * Time.deltaTime, 0, 0);
-        else if(transform.position.x > 0)
-            transform.Rotate(-currentAngularVelocity * Time.deltaTime, 0 ,0);
-        
-        if(transform.position.z >= 0)
-            transform.Rotate(0,0, currentAngularVelocity * Time.deltaTime);
-        else if(transform.position.z < 0)
-            transform.Rotate(0,0, -currentAngularVelocity * Time.deltaTime);
+        // Keep the butterflies upright: their only rotation is a local yaw.
+        transform.Rotate(0f, currentAngularVelocity * Time.deltaTime, 0f, Space.Self);
 
         
         Profiler.EndSample();
@@ -63,23 +54,26 @@ public class OptimUnit : MonoBehaviour
         Profiler.BeginSample("Boundary Check");
         
         //check if we are moving away from the zone and invert velocity if this is the case
-        if (transform.position.x > areaSize.x && currentVelocity.x > 0)
+        Vector3 localPosition = transform.localPosition;
+
+        // The area belongs to the parent, so evaluate bounds in local space too.
+        if (localPosition.x > areaSize.x && currentVelocity.x > 0)
         {
             currentVelocity.x *= -1;
             PickNewVelocityChangeTime(); //we pick a new change time as we changed velocity
         }
-        else if (transform.position.x < -areaSize.x && currentVelocity.x < 0)
+        else if (localPosition.x < -areaSize.x && currentVelocity.x < 0)
         {
             currentVelocity.x *= -1;
             PickNewVelocityChangeTime();
         }
         
-        if (transform.position.z > areaSize.z && currentVelocity.z > 0)
+        if (localPosition.z > areaSize.z && currentVelocity.z > 0)
         {
             currentVelocity.z *= -1;
             PickNewVelocityChangeTime(); //we pick a new change time as we changed velocity
         }
-        else if (transform.position.z < -areaSize.z && currentVelocity.z < 0)
+        else if (localPosition.z < -areaSize.z && currentVelocity.z < 0)
         {
             currentVelocity.z *= -1;
             PickNewVelocityChangeTime();
@@ -127,7 +121,7 @@ public class OptimUnit : MonoBehaviour
 
         //transform.position = position;
 
-        transform.position = transform.position + currentVelocity * Time.deltaTime;
+        transform.localPosition += currentVelocity * Time.deltaTime;
     }
 
     private void HandleTime()

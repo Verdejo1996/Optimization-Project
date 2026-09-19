@@ -18,7 +18,8 @@ public class OptimManager : MonoBehaviour
             Random.Range(-Size.y, Size.y),
             Random.Range(-Size.z, Size.z));
 
-            var newUnit = Instantiate(OptimPrefab, position, Quaternion.identity);
+            var newUnit = Instantiate(OptimPrefab, transform.position + position, Quaternion.identity, transform);
+
             newUnit.SetAreaSize(Size);
         }
     }
