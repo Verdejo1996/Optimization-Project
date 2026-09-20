@@ -5727,11 +5727,14 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1e456d4a9fce4b11a04a1a2d4578f50a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  rotationSpeed: 3
+  rotationSpeed: 0.5
   skyboxMaterial: {fileID: 2100000, guid: 26f55ddef4057d341bb944e97b32d31c, type: 2}
   sunLight: {fileID: 5839219670521690305}
   dayExposure: 0.0035
   nightExposure: 0.0002
+  nightAmbientIntensity: 0
+  postProcessVolume: {fileID: 1752049260}
+  nightPostExposure: -2
 --- !u!1001 &1575350618
 PrefabInstance:
   m_ObjectHideFlags: 0
