@@ -131,5 +131,5 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   animal: 2
-  maxPhotoDistance: 30
+  maxPhotoDistance: 13
   aimPoint: {fileID: 0}
