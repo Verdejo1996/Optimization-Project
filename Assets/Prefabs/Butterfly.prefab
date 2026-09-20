@@ -396,6 +396,7 @@ GameObject:
   - component: {fileID: 50079192208325546}
   - component: {fileID: 5258189248309921034}
   - component: {fileID: 3180276204150130718}
+  - component: {fileID: 4426637016159236509}
   m_Layer: 0
   m_Name: Butterfly
   m_TagString: Untagged
@@ -450,6 +451,21 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7bd4aa01157ba454d9f93a427005f1c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &4426637016159236509
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2011891168392720964}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 358fcdf755c8ce345b1d6378fa8a680c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animal: 0
+  maxPhotoDistance: 10
+  aimPoint: {fileID: 0}
 --- !u!1 &2211232487438579156
 GameObject:
   m_ObjectHideFlags: 0

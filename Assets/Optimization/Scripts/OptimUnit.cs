@@ -1,7 +1,7 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
-using UnityEditor.ShaderGraph.Internal;
+//using UnityEditor.ShaderGraph.Internal;
 using UnityEngine;
 using UnityEngine.Profiling;
 using Random = UnityEngine.Random;
@@ -107,21 +107,26 @@ public class OptimUnit : MonoBehaviour
 
     void Move()
     {
-        //Vector3 position = transform.position;
+        Vector3 position = transform.localPosition;
 
-        //float distanceToCenter = Vector3.Distance(Vector3.zero, position);
-        //float speed = 0.5f + distanceToCenter / areaSize.magnitude;
+        float distanceToCenter = Vector3.Distance(Vector3.zero, position);
+        float areaMagnitude = areaSize.magnitude;
+        float normalizedDistance = areaMagnitude > 0.0001f
+            ? distanceToCenter / areaMagnitude
+            : 0f;
+        float speed = 0.5f + normalizedDistance;
 
-        //int steps = Random.Range(1000, 2000);
-        //float increment = Time.deltaTime / steps;
-        //for (int i = 0; i < steps; ++i)
-        //{
-        //    position += currentVelocity * increment * speed;
-        //}
+        int steps = Random.Range(1000, 2000);
+        float increment = Time.deltaTime / steps;
 
-        //transform.position = position;
+        for (int i = 0; i < steps; ++i)
+        {
+            position += currentVelocity * increment * speed;
+        }
 
-        transform.localPosition += currentVelocity * Time.deltaTime;
+        transform.localPosition = position;
+
+        //transform.localPosition += currentVelocity * Time.deltaTime;
     }
 
     private void HandleTime()
