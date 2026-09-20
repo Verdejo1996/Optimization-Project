@@ -11,7 +11,7 @@ AnimatorStateMachine:
   m_ChildStates:
   - serializedVersion: 1
     m_State: {fileID: 8250246121380115370}
-    m_Position: {x: 200, y: 0, z: 0}
+    m_Position: {x: 350, y: 120, z: 0}
   m_ChildStateMachines: []
   m_AnyStateTransitions: []
   m_EntryTransitions: []
@@ -64,7 +64,7 @@ AnimatorState:
   m_MirrorParameterActive: 0
   m_CycleOffsetParameterActive: 0
   m_TimeParameterActive: 0
-  m_Motion: {fileID: -7171946338678819097, guid: d9e7636e91933714194d263cbfe37a74, type: 3}
+  m_Motion: {fileID: 7400000, guid: 4ac531ac4f5b676489ad6154f704ada1, type: 2}
   m_Tag: 
   m_SpeedParameter: 
   m_MirrorParameter: 
