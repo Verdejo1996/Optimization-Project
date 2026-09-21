@@ -52,12 +52,24 @@ PrefabInstance:
       value: 127
       objectReference: {fileID: 0}
     - target: {fileID: 100004, guid: 0347a2ca593e212468d38a00c0f15925, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100004, guid: 0347a2ca593e212468d38a00c0f15925, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 126
       objectReference: {fileID: 0}
     - target: {fileID: 100006, guid: 0347a2ca593e212468d38a00c0f15925, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 100006, guid: 0347a2ca593e212468d38a00c0f15925, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 126
+      objectReference: {fileID: 0}
+    - target: {fileID: 100008, guid: 0347a2ca593e212468d38a00c0f15925, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 100008, guid: 0347a2ca593e212468d38a00c0f15925, type: 3}
       propertyPath: m_StaticEditorFlags
