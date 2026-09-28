@@ -53,11 +53,11 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 1d2ed9cc10dda1245b29dcdf4fa052bf, type: 2}
     - target: {fileID: -5051306292187163037, guid: 5e76989194570e246acc05a8d2697af2, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -3435473156833451138, guid: 5e76989194570e246acc05a8d2697af2, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 100006, guid: 5e76989194570e246acc05a8d2697af2, type: 3}
       propertyPath: m_Name
@@ -93,7 +93,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20500000, guid: 5e76989194570e246acc05a8d2697af2, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2145386795432356804, guid: 5e76989194570e246acc05a8d2697af2, type: 3}
       propertyPath: m_ProbeAnchor

@@ -101,7 +101,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3912640345146306263, guid: d162d260ab0c07b43b7e7e90d954b83a, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -3497775262241607021, guid: d162d260ab0c07b43b7e7e90d954b83a, type: 3}
       propertyPath: m_ProbeAnchor
@@ -121,7 +121,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: -3285076448780485497, guid: d162d260ab0c07b43b7e7e90d954b83a, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -927199367670048503, guid: d162d260ab0c07b43b7e7e90d954b83a, type: 3}
       propertyPath: m_Name
@@ -129,7 +129,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551014577142218206, guid: d162d260ab0c07b43b7e7e90d954b83a, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5551014577142218206, guid: d162d260ab0c07b43b7e7e90d954b83a, type: 3}
       propertyPath: m_FadeMode
