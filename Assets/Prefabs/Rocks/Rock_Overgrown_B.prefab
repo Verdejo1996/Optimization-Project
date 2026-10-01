@@ -53,7 +53,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: dde3f8edf14984b4a8709892ab5c4c92, type: 2}
     - target: {fileID: -9026318648868604338, guid: b2c98a43e7a97e94280599e0429f11b3, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: -9026318648868604338, guid: b2c98a43e7a97e94280599e0429f11b3, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -129,7 +129,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5133655447531084853, guid: b2c98a43e7a97e94280599e0429f11b3, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5133655447531084853, guid: b2c98a43e7a97e94280599e0429f11b3, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -137,7 +137,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5551014577142218206, guid: b2c98a43e7a97e94280599e0429f11b3, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5551014577142218206, guid: b2c98a43e7a97e94280599e0429f11b3, type: 3}
       propertyPath: m_FadeMode
