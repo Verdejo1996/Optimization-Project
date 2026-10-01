@@ -107,26 +107,26 @@ public class OptimUnit : MonoBehaviour
 
     void Move()
     {
-        Vector3 position = transform.localPosition;
+        //Vector3 position = transform.localPosition;
 
-        float distanceToCenter = Vector3.Distance(Vector3.zero, position);
-        float areaMagnitude = areaSize.magnitude;
-        float normalizedDistance = areaMagnitude > 0.0001f
-            ? distanceToCenter / areaMagnitude
-            : 0f;
-        float speed = 0.5f + normalizedDistance;
+        //float distanceToCenter = Vector3.Distance(Vector3.zero, position);
+        //float areaMagnitude = areaSize.magnitude;
+        //float normalizedDistance = areaMagnitude > 0.0001f
+        //    ? distanceToCenter / areaMagnitude
+        //    : 0f;
+        //float speed = 0.5f + normalizedDistance;
 
-        int steps = Random.Range(1000, 2000);
-        float increment = Time.deltaTime / steps;
+        //int steps = Random.Range(1000, 2000);
+        //float increment = Time.deltaTime / steps;
 
-        for (int i = 0; i < steps; ++i)
-        {
-            position += currentVelocity * increment * speed;
-        }
+        //for (int i = 0; i < steps; ++i)
+        //{
+        //    position += currentVelocity * increment * speed;
+        //}
 
-        transform.localPosition = position;
+        //transform.localPosition = position;
 
-        //transform.localPosition += currentVelocity * Time.deltaTime;
+        transform.localPosition += currentVelocity * Time.deltaTime;
     }
 
     private void HandleTime()
