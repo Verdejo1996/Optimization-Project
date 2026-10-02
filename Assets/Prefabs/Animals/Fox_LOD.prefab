@@ -4294,6 +4294,7 @@ GameObject:
   - component: {fileID: 4964366331769395370}
   - component: {fileID: 8233440545626829462}
   - component: {fileID: 6494892849934233092}
+  - component: {fileID: 345926184294669525}
   m_Layer: 0
   m_Name: Fox_LOD
   m_TagString: Untagged
@@ -4374,6 +4375,21 @@ LODGroup:
     renderers:
     - renderer: {fileID: 2687175804889962728}
   m_Enabled: 1
+--- !u!114 &345926184294669525
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7284992759611396251}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 358fcdf755c8ce345b1d6378fa8a680c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animal: 2
+  maxPhotoDistance: 10
+  aimPoint: {fileID: 0}
 --- !u!1 &7303178309139804060
 GameObject:
   m_ObjectHideFlags: 0

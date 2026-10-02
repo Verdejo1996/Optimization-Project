@@ -5059,6 +5059,7 @@ GameObject:
   - component: {fileID: 6423997756360887923}
   - component: {fileID: 1664611397384193978}
   - component: {fileID: 8868400677475112426}
+  - component: {fileID: -2203389618584315608}
   m_Layer: 0
   m_Name: Deer_LOD
   m_TagString: Untagged
@@ -5147,6 +5148,21 @@ LODGroup:
     - renderer: {fileID: 2459859723907633850}
     - renderer: {fileID: 8195912037280570274}
   m_Enabled: 1
+--- !u!114 &-2203389618584315608
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8462958754092935294}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 358fcdf755c8ce345b1d6378fa8a680c, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  animal: 1
+  maxPhotoDistance: 10
+  aimPoint: {fileID: 0}
 --- !u!1 &8495586351316550017
 GameObject:
   m_ObjectHideFlags: 0

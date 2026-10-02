@@ -102,9 +102,9 @@ Animation:
   m_GameObject: {fileID: 7495640670333915837}
   m_Enabled: 1
   serializedVersion: 4
-  m_Animation: {fileID: 7400000, guid: 6ce886fe8b610a342a9e6e5b290e11e1, type: 2}
+  m_Animation: {fileID: 7400000, guid: 0caa0dcb1db97394ca1e44795b2fd7e4, type: 2}
   m_Animations:
-  - {fileID: 7400000, guid: 6ce886fe8b610a342a9e6e5b290e11e1, type: 2}
+  - {fileID: 7400000, guid: 0caa0dcb1db97394ca1e44795b2fd7e4, type: 2}
   m_WrapMode: 0
   m_PlayAutomatically: 1
   m_AnimatePhysics: 0
