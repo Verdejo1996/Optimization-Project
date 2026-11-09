@@ -5284,10 +5284,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 16720245}
     m_Modifications:
-    - target: {fileID: 7284992759611396251, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
-      propertyPath: m_Name
-      value: Fox_LOD
-      objectReference: {fileID: 0}
     - target: {fileID: 4964366331769395370, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -39.689
@@ -5327,6 +5323,10 @@ PrefabInstance:
     - target: {fileID: 4964366331769395370, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7284992759611396251, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
+      propertyPath: m_Name
+      value: Fox_LOD
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5830,7 +5830,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 20515148, guid: 1d8f45db8561d2d40a7cc7263db7b9d1, type: 3}
       propertyPath: m_Enabled
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -8272,10 +8272,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 16720245}
     m_Modifications:
-    - target: {fileID: 7284992759611396251, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
-      propertyPath: m_Name
-      value: Fox_LOD (2)
-      objectReference: {fileID: 0}
     - target: {fileID: 4964366331769395370, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -40.623
@@ -8315,6 +8311,10 @@ PrefabInstance:
     - target: {fileID: 4964366331769395370, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7284992759611396251, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
+      propertyPath: m_Name
+      value: Fox_LOD (2)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9582,10 +9582,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 16720245}
     m_Modifications:
-    - target: {fileID: 7284992759611396251, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
-      propertyPath: m_Name
-      value: Fox_LOD (1)
-      objectReference: {fileID: 0}
     - target: {fileID: 4964366331769395370, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
       propertyPath: m_LocalPosition.x
       value: -39.660004
@@ -9625,6 +9621,10 @@ PrefabInstance:
     - target: {fileID: 4964366331769395370, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7284992759611396251, guid: ea81d0f88faa776408e56fe0162e61f9, type: 3}
+      propertyPath: m_Name
+      value: Fox_LOD (1)
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
