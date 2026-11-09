@@ -3,7 +3,12 @@ guid: 41c14b2a8c23252438c59a0d69a9cd00
 ModelImporter:
   serializedVersion: 22200
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: schmetterling
+    second: {fileID: 2100000, guid: a65a175029fff8a4cba533af810e3fc1, type: 2}
   materials:
     materialImportMode: 2
     materialName: 0
